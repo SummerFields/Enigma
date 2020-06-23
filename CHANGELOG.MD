@@ -1,5 +1,86 @@
 # Changelog
 
+1.16 v1.7
+-------
+- Amélioration des transitions douces pour le gravier, le sable et le sable rouge qui supporte désormais les différents blocs de terre cuite et de béton
+- Amélioration des transitions pour l'herbe qui supporte désormais les blocs de grès et des grès rouges
+- Amélioration des transitions dources pour la gravier, la terre et la terre stérile pour les rendres moins imposant
+- Amelioration des textures pour les pastèques pour les rendres raccord entre plusieurs pastèques
+- Changement de texture pour le lapis lazuli
+
+
+1.16 v1.6
+-------
+- Ajout des transitions douces pour le podzol
+- Ajout des transitions douces pour la terre stérile
+- Ajout de la prise en charge des blocs de pierre taillés et ces dérivés avec toutes les transitions douces en place
+- Amélioration des barres de connexions réseaux pour une meilleure expérience utilisateur
+- Remplacement de l'interface de la citrouille placé comme casque par l'overlay du projet
+- Correction de la texture du pupitre qui afficher des livres noirs du fait du modèle 3D
+- Correction des textures manquante sur certain modèle de rail tournant
+- Correction sur les transitions douces de l'herbe qui ne fonctionnais pas avec l'andésite, le granite et la pierre moussue
+
+
+1.16 v1.5
+-------
+- Ajout de la texture manquante pour les warped roots
+- Changement de texture pour les cotes des dalles de chenes petrifiée
+- Corrections de quelques problemes d'intefaces supplémentaires
+
+
+1.16 v1.4
+-------
+- Toutes les potions possèdent désormais des textures propres à leurs effets
+- Nouvelle texture pour le bloc cible (target block)
+- Ajout de modèle 3D pour les chaines et lanternes améliorant leurs aspects surtout celui des chaines qui paraisse bien plus solide maintenant
+- Ajout des transitions douces (overlay) avec l'andésite, la diorite et le granite seulement en présence de pierre
+- Ajout des textures pour le mod "Voxel map" donnant un bien meilleur aspect à la mini-carte
+- Ajout des anciennes textures pour le grès (sandstone) et le grès rouge (red sandstone) pour avoir une texture différentes de leurs versions lisses
+- Revue complète de l'interface pour ajouter des fonds sous les titres des interfaces et corriger les textures mal positionnées
+- Amélioration de l'interface pour l'entonnoir (hoppeur)
+- Amélioration des fonds pour l'espace progrès (advancements)
+- Correction de la texture du détecteur de lumière en position nuit qui était marron au lieu d'être bleu
+
+
+1.16 v1.3
+-------
+- Ajout d'overlay pour la neige
+- Ajout des feuillages comme le mod Better Folliage
+- Ajout de la texture pour le sélecteur de mode de jeu (gamemode switcher)
+- Ajout des interfaces en version colorés en accord avec la shulker ouverte
+- Ajout d'un modele 3D pour le pupitre (lectern) et la table d'enchantement
+- Ajout de nouvelles textures pour ajouter des variantes de mob (vache, mouton, zombie, etc)
+- Ajout d'un ciel personnalisé
+- Ajout des textures pour le support de Realms
+- Amélioration du modele 3D du barril lors de son ouverture : le couvercle s'ouvre desormais vers le haut et plus sur le cote du bloc.
+- Amélioration de la dalle de chene petrifiée avec l'ajout de nouvelles textures comme des poissons supplementaires
+- Correction de l'affichage en main de la dalle de chene petrifiée qui n'utilisait pas le bon rendu
+- Correction de la dalle de chene petrifiée qui n'affichait pas toutes les variantes de textures dans les biomes classisques comme les plaines ou les forets
+- Suppression de l'overlay avec les feuilles de chenes car inutile desormais avec les nouveaux feuillages
+
+
+1.16 v1.2
+-------
+- Ajout d'overlay pour l'herbe, la terre, le gravier, le sable, le sable rouge et les feuilles de chenes
+- Ajout d'un écran de chargement personnalisé au couleur du projet
+- Ajout d'un nouveau modele et de textures variates pour faire de la dalle de chene petrifiée (`petrified oak`) des paniers a fruits et legumes
+- Ajout des textures connectés pour la pierre taillé ciselée (`chiseled stone bricks`)
+- Ajout d'une texture pour le `debug stick`
+- Amélioration de la texture d'effet d'enchantement des items
+- Amélioration de l'icon du pack pour utiliser la banniere du projet
+- Correction de la texture de la dalle de pierre noir polie car elle n'avait pas la meme texture que l'objet en main
+
+
+1.16 v1.1
+-------
+- Correction du `blockstates` pour les dalles de crimson et warped
+
+
+1.16 v1.0
+-------
+- Support de la 1.16.2 avec les nouvelles textures, nouvelles entités et autres changements
+
+
 1.15 v1.0
 -------
 - Support de la 1.15 avec les nouvelles textures, nouvelles entités et autres changements
