@@ -1,5 +1,26 @@
 # Changelog
 
+1.18 v1.2
+-------
+- Ajout des transitions douces pour le bloc de mousse
+- Ajout de variantes pour les poulpes luisants
+- Ajout de variantes pour les slimes
+- Amélioration des transitions douces de l'herbe pour supporter le bloc de mousse
+- Correction de la couleur de la laine grise et gris clair pour avoir une cohérence avec les bannières de la même couleur
+
+
+1.18 v1.1
+-------
+- Amélioration des tableaux pour les rendre plus cohérent avec le thème médiéval
+- Amélioration des textures des lits pour les rendre plus cohérent avec le thème médiéval
+- Correction de la texture de fond pour les effets de potions
+
+
+1.18 v1.0
+-------
+- Support de la 1.18 et autres changements
+
+
 1.17 v1.2
 -------
 - Ajout d'un modèle 3D pour les bibliothèques
@@ -7,7 +28,7 @@
 - Ajout de la texture pour le disque de musique `otherside`
 - Ajout de la texture pour le sac
 - Ajout de la texture `starfield02.png` manquant
-- Ajout d'un modèle pour chaque tapis afin d'ajouter des franges sur les quatres cotés
+- Ajout d'un modèle pour chaque tapis afin d'ajouter des franges sur les quatre cotés
 - Amélioration de la texture de la lanterne aquatique
 - Amélioration de la texture de l'étoile de feu d'artifice
 - Amélioration de la texture des éléments enchantés
@@ -38,7 +59,7 @@
 - Amélioration des transitions douces pour le gravier, le sable et le sable rouge qui supporte désormais les différents blocs de terre cuite et de béton
 - Amélioration des transitions pour l'herbe qui supporte désormais les blocs de grès et des grès rouges
 - Amélioration des transitions dources pour la gravier, la terre et la terre stérile pour les rendres moins imposant
-- Amelioration des textures pour les pastèques pour les rendres raccord entre plusieurs pastèques
+- Amélioration des textures pour les pastèques pour les rendres raccord entre plusieurs pastèques
 - Changement de texture pour le lapis lazuli
 
 
