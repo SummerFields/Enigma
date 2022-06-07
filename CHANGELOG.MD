@@ -1,5 +1,31 @@
 # Changelog
 
+1.19 v1.2
+-------
+- Amélioration des interfaces des blocs utilisables (comme la table de fabrication, les coffres, la table d'enchantement, etc ...) et celle des villageois pour ajouter un arrière-plan sous le texte "Inventaire" pour les rendre cohérentes entre elles
+- Modification de la texture de fond du menu options : du gravier au sable
+- Correction des textures des plaques de pression en bois de mangrove et en bois du nether. Elles avaient une texture avec une bordure incohérente avec les autres plaques de pression
+
+
+1.19 v1.1
+-------
+- Amélioration du menu avec un nouveau fond avec une vue sur la ville de Jovia (Contribution d'Infernaton)
+- Correction d'un problème sur le modèle des trappes, spécifiques a certaines orientations qui affichent l'intérieur de la trappe vide
+- Correction de la texture du bloc "brique de quartz" qui avait la texture quartz et non une version brique
+
+
+1.19 v1.0
+-------
+- Support de la 1.19 et autres changements
+- Ajout du support optifine pour avoir des textures personnalisés spécifiques a chaque livre enchanté
+- Amélioration des textures des blocs de minerais pour les faires rendres coherentes avec les versions pour l'ardoise des abîmes (deepslate)
+- Amélioration des modèles pour certains murets
+- Amélioration des modèles pour les bouttons dans leurs versions afficher dans l'inventaire et celle tenue en main
+- Amélioration du modèle pour le métier à tisser (loom)
+- Refonte des animations et textures pour la boussole et l'horloge pour les rendres plus pratique et homogene
+- Correction du modèle du bloc de fève de cacao qui n'avait pas les bonnes dimensions
+
+
 1.18 v1.2
 -------
 - Ajout des transitions douces pour le bloc de mousse
