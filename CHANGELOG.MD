@@ -1,5 +1,36 @@
 # Changelog
 
+1.20.0 v1.4
+-------
+- Ajout de la texture pour la plante Sarracénie (pitcher plant item)
+- Modification des textures des panneaux, car désormais les deux faces sont éditables
+- Remplacement de la texture du block d'apparition de monstre (mob spawner) pour utilisé la nouvelle texture que Likpi a faite pour la 1.21
+- Remplacement de la texture du golem de faire par une vieille texture plus homogène avec le reste du pack (tiré de la version 1.4 du summerfields)
+
+
+1.20.0 v1.3
+-------
+- Correction du modele 3D pour le chaudron qui avait une face transparente sur l'orientation Ouest avec un bloc adjacent (Merci a Lipki pour le debug)
+
+
+1.20.0 v1.2
+-------
+- Ajout des textures pour la plante Sarracénie(pitcher plant)
+
+
+-------
+- Ajout de la statue du père Rimoras pour l'abbaye de Rimori (nécessite Optifine)
+
+
+1.20.0 v1.0
+-------
+- Support de la 1.20.0, 1.20.1 et autres changements
+- Ajout de textures pour le nouveau menu de création des mondes solo
+- Ajout des transitions douces pour les blocs de gravier et de sable suspicieux
+- Refonte des logos minecraft (menu principal, menu realms)
+- Prise en charge des blocs gravier suspicieux (suspicious gravel), sable suspicieux (suspicious sand), briques de terre (mud bricks) et terre des âmes (soul soil) dans les transitions douces
+
+
 1.19.4 v1.0
 -------
 - Support de la 1.19 et autres changements
