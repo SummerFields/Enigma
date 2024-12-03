@@ -1,5 +1,29 @@
 # Changelog
 
+1.21.4 v1.2
+-------
+- Ajout de la texture manquante pour le bateau en bois pale (pale_oak_boat)
+
+
+1.21.4 v1.1
+-------
+- Amélioration de la couleur des textures du kelps pour le rendre moins jaune (Suggestion de Fanto)
+- Correction d'un problème de texture pour la roche infecté (infected stone)
+- Suppression des textures aléatoires pour l'andesite polie (polished andesite) car la texture etait celle du summerfield
+
+
+1.21.4 v1.0
+-------
+- Support de la 1.21.4 et autres changements
+- Réorganisation de la structure du pack pour tout simplifier
+- Ajout de transition douce sur le bloc de mycélium (mycelium)
+- Ajout de transition douce sur le bloc de terre racineuse (rooted dirt)
+- Refonte des nombreuses animations pour les rendre plus légères et plus optimisées
+- Prise en charge des blocs de boue (mud) dans les transitions douces
+- Remplacement des feuilles de bouleau (texture enigma) par celle du summerfield (rendu plus joli)
+- Suppression support Optifine pour les axolotls dans un seau
+
+
 1.21.2 - 1.21.3 v1.2
 -------
 - Correction d'un problème de modele sur les bamboo (corrigé depuis la 1.21.0 - 1.21.1 v1.3)
